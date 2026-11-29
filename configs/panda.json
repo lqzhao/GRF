@@ -1,0 +1,9 @@
+{
+  "robot": "panda",
+  "profile": "balanced",
+  "association_mode": "legacy",
+  "gate_first_q": false,
+  "keypoint_weight": 0.0,
+  "mesh_geometry": "collision",
+  "seed": 0
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grf-robot"
+version = "0.1.0"
+description = "Geometric Refinement with Feedback for monocular robot state estimation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "GRF authors"}]
+dependencies = [
+    "numpy>=1.26,<2",
+    "torch>=2.4,<2.5",
+    "pytorch3d>=0.7.8,<0.8",
+    "pytorch-kinematics>=0.10,<0.11",
+    "scipy>=1.11,<1.16",
+    "trimesh>=4.6,<5",
+    "open3d>=0.18,<0.20",
+]
+
+[project.scripts]
+grf = "grf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+grf = ["py.typed"]

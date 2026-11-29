@@ -1,0 +1,6 @@
+# Install PyTorch and PyTorch3D separately as described in README.md.
+numpy==1.26.4
+scipy==1.15.3
+trimesh==4.6.4
+pytorch-kinematics==0.10.0
+open3d==0.19.0

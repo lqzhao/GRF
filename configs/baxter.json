@@ -1,0 +1,10 @@
+{
+  "robot": "baxter",
+  "profile": "balanced",
+  "association_mode": "distinct_link",
+  "gate_first_q": true,
+  "keypoint_weight": 0.5,
+  "baxter_geometry": "manufacturer",
+  "mesh_geometry": "collision",
+  "seed": 20261128
+}

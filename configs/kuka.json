@@ -1,0 +1,9 @@
+{
+  "robot": "kuka",
+  "profile": "balanced",
+  "association_mode": "distinct_link",
+  "gate_first_q": true,
+  "keypoint_weight": 0.5,
+  "mesh_geometry": "collision",
+  "seed": 20261128
+}
